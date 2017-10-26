@@ -10,5 +10,5 @@ Task accomplishment description for week 1 as fallow:
    * **Description:** I have pushed all the projects which done previously in my academic curriculum.
    * **Link:** https://github.com/shitalmule04
 ##### Next--> [Week 2](https://github.com/shitalmule04/project-activity/wiki/Week-2) 
-##### Home--> [Main Pages](https://github.com/shitalmule04/project-activity-status-report/wiki)
+
 
