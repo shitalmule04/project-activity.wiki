@@ -4,7 +4,7 @@
 1. Join IRC channel and start using it.
    * **Status:** Done
    * **Description:** I have joined #ritinlug, ##university-outreach, #pyconpune, #dgplug IRC channels. To join the IRC channel I used **HexChat** IRC client. My nickname is **smule**.
-
+##### Next [Week 2](https://github.com/shitalmule04/project-activity/wiki/Week-2)  
 
 
 
