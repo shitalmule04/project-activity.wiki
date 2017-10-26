@@ -5,6 +5,10 @@ Task accomplishment description for week 2 as fallows:
    * **Status:** Done
    * **Description:** I had try to install **urllib3** with pip and wrote blog on **wordpress**.
    * **Link:** https://shitalmule.wordpress.com/
+   * **References:** 
+           https://pypi.python.org/pypi/urllib3 ,
+           https://urllib3.readthedocs.io/en/latest/
+
 ##### Back-->[Week 1](https://github.com/shitalmule04/project-activity/wiki/Week-1) 
 ##### Next-->[Week 3](https://github.com/shitalmule04/project-activity/wiki/Week-3)
 ##### Home-->[Main Pages](https://github.com/shitalmule04/project-activity-status-report/wiki)
