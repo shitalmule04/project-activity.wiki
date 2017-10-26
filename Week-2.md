@@ -11,4 +11,3 @@ Task accomplishment description for week 2 as fallows:
 
 ##### Back-->[Week 1](https://github.com/shitalmule04/project-activity/wiki/Week-1) 
 ##### Next-->[Week 3](https://github.com/shitalmule04/project-activity/wiki/Week-3)
-##### Home-->[Main Pages](https://github.com/shitalmule04/project-activity-status-report/wiki)
