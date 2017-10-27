@@ -6,9 +6,9 @@ Task accomplishment description for week 3 as fallows:
    * **Status:** Done
    * **Link:** https://shitalmule04.github.io/
    * **References:** 
-           https://fedoramagazine.org/make-github-pages-blog-with-pelican/ ,
-           http://badrihippo.github.io/pelican-on-a-branch.html
-           https://www.youtube.com/watch?v=7Oy_OXxcHcg&t=302s
+     * https://fedoramagazine.org/make-github-pages-blog-with-pelican/
+     * http://badrihippo.github.io/pelican-on-a-branch.html
+     * https://www.youtube.com/watch?v=7Oy_OXxcHcg&t=302s
 
-##### Back-->[Week 1](https://github.com/shitalmule04/project-activity/wiki/Week-2) 
-##### Next-->[Week 3](https://github.com/shitalmule04/project-activity/wiki/Week-4)
+##### Back-->[Week 2](https://github.com/shitalmule04/project-activity/wiki/Week-2) 
+##### Next-->[Week 4](https://github.com/shitalmule04/project-activity/wiki/Week-4)
