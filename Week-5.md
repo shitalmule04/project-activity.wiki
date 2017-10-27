@@ -12,5 +12,5 @@ Task accomplishment description for week 4 as fallows:
    * **Link:** https://github.com/shitalmule04/python-learning
    * **References:** http://pymbook.readthedocs.io/en/latest/
 
-##### Back-->[Week 3](https://github.com/shitalmule04/project-activity/wiki/Week-4) 
-##### Next-->[Week 5](https://github.com/shitalmule04/project-activity/wiki/Week-6)
+##### Back-->[Week 4](https://github.com/shitalmule04/project-activity/wiki/Week-4) 
+##### Next-->[Week 6](https://github.com/shitalmule04/project-activity/wiki/Week-6)
