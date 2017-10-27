@@ -4,7 +4,7 @@ Task accomplishment description for week 4 as fallows:
 
 1. **Write posts on IRC**
    * **Status:** Done
-   * **Description:** Study and used NickServe, Bouncers (EliteBNC).
+   * **Description:** I have studied and used NickServe, Bouncers (EliteBNC).
    * **Link:** https://shitalmule04.github.io/category/irc.html
 
 
@@ -15,6 +15,7 @@ Task accomplishment description for week 4 as fallows:
      * The Beginning
      * Variables and Datatypes
    * **Link:** https://github.com/shitalmule04/python-learning
+   * **References:** http://pymbook.readthedocs.io/en/latest/
 
 ##### Back-->[Week 3](https://github.com/shitalmule04/project-activity/wiki/Week-3) 
 ##### Next-->[Week 5](https://github.com/shitalmule04/project-activity/wiki/Week-5)
