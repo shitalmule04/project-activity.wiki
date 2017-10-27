@@ -11,9 +11,9 @@ Task accomplishment description for week 4 as fallows:
 2. Study **Python for you and me** book, push programs on GitHub.
    * **Status:** In progress.
    * **Description:** Following chapters I have studied-
-    * Installation
-    * The Beginning
-    * Variables and Datatypes
+     * Installation
+     * The Beginning
+     * Variables and Datatypes
    * **Link:** https://github.com/shitalmule04/python-learning
 
 ##### Back-->[Week 3](https://github.com/shitalmule04/project-activity/wiki/Week-3) 
