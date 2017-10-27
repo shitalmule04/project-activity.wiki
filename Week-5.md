@@ -1,6 +1,6 @@
 ## Week 5
 ## Date: 15/10/2017 to 21/10/2017
-Task accomplishment description for week 4 as fallows:
+Task accomplishment description for week 5 as fallows:
    
 1. Study **Python for you and me** book and push programs on GitHub.
    * **Status:** In progress.
