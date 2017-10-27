@@ -8,7 +8,9 @@ Task accomplishment description for week 1 as fallow:
 2. Learn git and push projects on GitHub repo.
    * **Status:** Done
    * **Description:** I have pushed all the projects which done previously in my academic curriculum.
+   * **References:** https://try.github.io/levels/1/challenges/1
    * **Link:** https://github.com/shitalmule04
+   
 ##### Next--> [Week 2](https://github.com/shitalmule04/project-activity/wiki/Week-2) 
 
 
