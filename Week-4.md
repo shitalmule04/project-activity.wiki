@@ -8,7 +8,7 @@ Task accomplishment description for week 4 as fallows:
    * **Link:** https://shitalmule04.github.io/category/irc.html
 
 
-2. Study **Python for you and me** book, push programs on GitHub.
+2. Study **Python for you and me** book and push programs on GitHub.
    * **Status:** In progress.
    * **Description:** Following chapters I have studied-
      * Installation
