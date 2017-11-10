@@ -15,7 +15,7 @@ Task accomplishment description for week 3 as fallows:
 
 2. **Write posts on git**
    * **Status:** Done
-   * **Link:** https://shitalmule04.github.io/category/githubgit.html
+   * **Link:** https://shitalmule04.github.io/category/git.html
 
 ##### Back-->[Week 2](https://github.com/shitalmule04/project-activity/wiki/Week-2) 
 ##### Next-->[Week 4](https://github.com/shitalmule04/project-activity/wiki/Week-4)
